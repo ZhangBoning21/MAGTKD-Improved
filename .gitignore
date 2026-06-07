@@ -1,0 +1,65 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+
+# Logs and local env files
+*.log
+logs/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded pretrained weights and large model assets
+pretrained_model/
+
+# Raw compressed datasets
+datasets/**/*.tar.gz
+datasets/**/*.zip
+datasets/**/*.7z
+datasets/**/MELD.Raw/
+
+# Training outputs and extracted features
+IEMOCAP/save_model/
+IEMOCAP/feature/video/
+IEMOCAP/feature/*.pkl
+MELD/save_model/
+MELD/MELD/save_model/
+MELD/feature/video/
+MELD/feature/*.pkl
+
+# Internal docs, presentations, reports (not for public repo)
+*.pptx
+*.docx
+paper/
+assets/
+agents.md
+OUR_IMPROVEMENTS.md
+MELD_FOUR_INNOVATION_ABLATION.md
+README_MELD_IMPROVEMENTS.md
+MAGTKD_MELD_*.md
